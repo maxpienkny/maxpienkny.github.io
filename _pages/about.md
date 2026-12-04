@@ -262,6 +262,26 @@ My email address is <a href="mailto:mpienkny@u.northwestern.edu">mpienkny@u.nort
 <div class="paper-entry">
 
   <div class="paper-title">
+    Bidding for Emissions
+  </div>
+
+  <div class="paper-authors">
+    with <a href="https://zkashner.github.io/"
+            class="no-underline">Zane Kashner</a>
+  </div>
+
+  <details>
+    <summary>Abstract</summary>
+    <p>
+      State and local governments compete for manufacturing plants that bring both jobs and air pollution. In this paper, we ask whether the health costs of that pollution enter the bidding. Linking tens of thousands of subsidy awards to plant emissions, we find that deciding governments capture most of a plant’s jobs but very little of its health costs, and that subsidy offers do not respond to the damage a plant is expected to cause, even the share borne by their own residents.
+    </p>
+  </details>
+
+</div>
+
+<div class="paper-entry">
+
+  <div class="paper-title">
     Political Slant in Online Communities: Participation and Persistence
   </div>
 
